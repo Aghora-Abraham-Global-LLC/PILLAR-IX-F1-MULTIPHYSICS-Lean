@@ -57,4 +57,3 @@ lake build pillar_ix_audit && lake exe pillar_ix_audit
 python3 verify_pillar_ix.py
 sha256sum -c SHA256SUMS --quiet && echo OK
 ```
-# PILLAR-IX-F1-MULTIPHYSICS-Lean
