@@ -1,0 +1,12 @@
+name = "PillarIX"
+defaultTargets = ["PillarIX", "pillar_ix_audit"]
+
+[[lean_lib]]
+name = "PillarIX"
+
+[[lean_exe]]
+name = "pillar_ix_audit"
+root = "PillarIXAudit"
+
+[[lean_lib]]
+name = "PillarIXExt"

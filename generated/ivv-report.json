@@ -1,0 +1,28 @@
+{
+  "pillar": "IX",
+  "version": "v2.7-F1_Final",
+  "preprint_doi": "10.5281/zenodo.25660884",
+  "preprint_status": "LIVE",
+  "software_doi": "10.5281/zenodo.25715576",
+  "lean_doi": null,
+  "seal_id": "SEAL_REG_TMD13_PILLAR_IX_F1_MULTIPHYSICS_8A8E4F39B5A7",
+  "seal_sha256": "517eb699613b08c4802bad716037a547c47ae3330c712e538eaa1d1e980581bd",
+  "tex_file": "PILLAR-IX-F1-MULTIPHYSICS-v2.7-F1_Final.tex",
+  "tex_sha256": "5d0da090de345ae7d8d143c4ddbca9ad4486ab7ec427340186440825aa313483",
+  "core_sha256": "2263789ce39eddcb4c1e73e3ba516ce736da936d89e147cdbbb63a743910cb4c",
+  "ext_sha256": "b697f2f72958c0c8f9d0775c6a3a30fbc6a98617793f3b3c72184a6bb02f3ce9",
+  "audit_sha256": "e940806c1a56bfc7868de155d4b458c9b8317237369edc020f058bd24ab1d450",
+  "lean_core": 128,
+  "lean_ext": 32,
+  "lean_total": 160,
+  "axioms_combined": {
+    "none": 87,
+    "propext": 3,
+    "quot_sound": 0,
+    "propext_quot": 70,
+    "bad_axioms": 0
+  },
+  "checks_passed": 123,
+  "open_items": [],
+  "status": "PASS"
+}

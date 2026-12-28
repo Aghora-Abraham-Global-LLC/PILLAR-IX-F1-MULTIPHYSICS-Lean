@@ -1,0 +1,15 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Copyright (c) 2026 Arya Arunachala Ananda Ghulam-e-Shah-e-Unmani
+BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC
+
+This repository contains the zero-Mathlib Lean 4.36.0 formalization and
+independent Python verifier accompanying the Pillar IX v2.7-F1_Final
+monograph (preprint DOI: 10.5281/zenodo.25660884; software DOI: 10.5281/zenodo.25715576).
+
+You are free to share and adapt this material for any purpose, even
+commercially, under the terms of the CC-BY-4.0 license, provided you give
+appropriate credit, provide a link to the license, and indicate if changes
+were made.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode

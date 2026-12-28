@@ -1,0 +1,32 @@
+{
+  "sealId": "SEAL_REG_TMD13_PILLAR_IX_F1_MULTIPHYSICS_8A8E4F39B5A7",
+  "paperId": "pillar-ix-f1-multiphysics",
+  "edition": "v2.7-F1_Final",
+  "preprintDoi": "10.5281/zenodo.25660884",
+  "artifactFileName": "PILLAR-IX-F1-MULTIPHYSICS-v2.7-F1_Final.tex",
+  "artifactSha256": "5d0da090de345ae7d8d143c4ddbca9ad4486ab7ec427340186440825aa313483",
+  "token": "tmd13-ivc:0d48b4f9ff709da1c8a50317f15b70c181e330b478e2ccc3397f2b4ecc328edd",
+  "chA_sha256": "1e788e5dd4811ec85c31a6481d767165bbac60df0198e1cae1fed762d18d8e3c",
+  "h106": "0x29753ba0b54da33797e81bfce6a",
+  "chB_f106": "0x1adf1e19beae0b428ddeb83c4cb",
+  "piDsa106": "0x0989301fbaf547d934bf66529d0",
+  "piKem106": "0x35ff9ae0ce6b2111546c5012f37",
+  "pi106": "0x033043a0e860a00a3ce90d8727b",
+  "witnessW106": "0x000000000000000544d44313357",
+  "manifestSha256": "a1d52142bffb66118fd4f870eb81c3a600e852637a60361ea1399a3d505ee815",
+  "sealDigestSha256": "8a8e4f39b5a743b41294303599b9b3ad3f136392ce483cab78449c711956b8a8",
+  "sealEnvelope": {
+    "artifactSha256": "5d0da090de345ae7d8d143c4ddbca9ad4486ab7ec427340186440825aa313483",
+    "authorOrcid": "0009-0004-5288-3949",
+    "directorate": "REGISTRY",
+    "edition": "v2.7-F1_Final",
+    "manifestSchema": "BDS-TMD13-MANIFEST-V13.2",
+    "manifestSha256": "a1d52142bffb66118fd4f870eb81c3a600e852637a60361ea1399a3d505ee815",
+    "paperId": "pillar-ix-f1-multiphysics",
+    "payloadSha256": "1e788e5dd4811ec85c31a6481d767165bbac60df0198e1cae1fed762d18d8e3c",
+    "preprintDoi": "10.5281/zenodo.25660884",
+    "sealSchema": "BDS-TMD13-REGISTRY-SEAL-V13.5",
+    "title": "Multiscale Vehicle Dynamics, Aeroelastic Porpoising, and Hodge-KYP Passivity",
+    "token": "tmd13-ivc:0d48b4f9ff709da1c8a50317f15b70c181e330b478e2ccc3397f2b4ecc328edd"
+  }
+}

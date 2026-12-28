@@ -1,0 +1,37 @@
+{
+  "title": "Pillar IX v2.7-F1_Final: Multiscale Vehicle Dynamics, Aeroelastic Porpoising, and Hodge-KYP Passivity \u2014 Lean 4.36.0 Archive (160/160 KERNEL_ONLY)",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "version": "2.7.0",
+  "publication_date": "2026-12-28",
+  "description": "Mathlib-free Lean 4.36.0 KERNEL_ONLY formalization of Pillar IX v2.7-F1_Final: 128/128 core PillarIX.* (85 none, 2 propext, 0 Quot.sound, 41 propext+Quot.sound; SHA-256 2263789ce39eddcb4c1e73e3ba516ce736da936d89e147cdbbb63a743910cb4c) + 32/32 standalone addendum PillarIXExt.lean (2 none, 1 propext, 0 Quot.sound, 29 propext+Quot.sound; SHA-256 b697f2f72958c0c8f9d0775c6a3a30fbc6a98617793f3b3c72184a6bb02f3ce9); combined 160/160 KERNEL_ONLY (87/3/0/70, 0 disallowed, 0 warnings, leanchecker --fresh replayed). Live Preprint DOI: 10.5281/zenodo.25660884 (.tex SHA-256 5d0da090de345ae7d8d143c4ddbca9ad4486ab7ec427340186440825aa313483, seal SEAL_REG_TMD13_PILLAR_IX_F1_MULTIPHYSICS_8A8E4F39B5A7); Live Software DOI: 10.5281/zenodo.25715576 (2026-12-28).",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC",
+      "orcid": "0009-0004-5288-3949"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25660884",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25715576",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "Lean 4.36.0",
+    "Pillar IX",
+    "KERNEL_ONLY",
+    "Burdet-Ferrandiz",
+    "Cayley SO(3)",
+    "Hodge-KYP",
+    "Lasry-Lions",
+    "Vehicle Dynamics"
+  ]
+}
